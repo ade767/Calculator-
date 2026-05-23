@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>TABLES</title>
+
+    <style>
+
+        
+
+        *{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+body{
+
+    background:#f4f7fb;
+
+    padding:20px;
+
+    color:#222;
+
+}
+
+h3{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    font-size:28px;
+
+    color:#0f172a;
+
+}
+
+form{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+
+    margin-bottom:30px;
+
+    overflow-x:auto;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-bottom:20px;
+
+}
+
+thead{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+th,
+
+td{
+
+    border:1px solid #d1d5db;
+
+    padding:12px;
+
+    text-align:center;
+
+}
+
+tr:nth-child(even){
+
+    background:#f8fafc;
+
+}
+
+tr:hover{
+
+    background:#e0f2fe;
+
+}
+
+input[type="number"],
+
+input[type="text"]{
+
+    width:100%;
+
+    padding:10px;
+
+    border:1px solid #cbd5e1;
+
+    border-radius:8px;
+
+    outline:none;
+
+    font-size:15px;
+
+    transition:0.3s;
+
+}
+
+input[type="number"]:focus,
+
+input[type="text"]:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 5px rgba(37,99,235,0.4);
+
+}
+
+input[type="submit"]{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+
+    margin-top:10px;
+
+}
+
+input[type="submit"]:hover{
+
+    background:#1d4ed8;
+
+    transform:scale(1.03);
+
+}
+
+#gpa,
+
+#answer{
+
+    margin-top:15px;
+
+    background:#eff6ff;
+
+    font-weight:bold;
+
+    text-align:center;
+
+}
+
+#pg,
+
+#cg,
+
+#answer{
+
+    max-width:200px;
+
+}
+
+@media(max-width:768px){
+
+    body{
+
+        padding:10px;
+
+    }
+
+    h3{
+
+        font-size:22px;
+
+    }
+
+    th,
+
+    td{
+
+        padding:8px;
+
+        font-size:14px;
+
+    }
+
+    input[type="submit"]{
+
+        width:100%;
+
+    }
+
+}
+
+        
+
+    </style>
+
+</head>
+
+<body>
+
+<h4 align="center">COME 🫴 AND CALCULATE YOUR GPA & CGPA 😊</h4>
+
+    
+
+    <form onsubmit="return calc()" align="center">
+
+    <table border="5">
+
+        <thead>
+
+            <th>S/N</th>
+
+            <th>Course code</th>
+
+            <th>Course unit<br>max 2</th>
+
+            <th>Ecat score<br>max 30</th>
+
+            <th>Exam score<br>max 70</th>
+
+        </thead>
+
+        
+
+        <tr>
+
+            <td>1</td>
+
+            <td>CHM 104</td>
+
+            
+
+ <td><input type="number" style="width:80px;" min="0" max="2" id="c1"
+
+  required></td>
+
+  
+
+ <td><input type="number" style="width:80px;" min="0" max="30" id="t1" required></td>
+
+ 
+
+ <td><input type="number" style="width:80px;" min="0" max="70" id="e1"
+
+  required></td>
+
+  
+
+        </tr>
+
+        
+
+        <tr>
+
+            <td>2</td>
+
+            <td>COS 102</td>
+
+            
+
+ <td><input type="number" style="width:80px;" min="0" max="2" id="c2"
+
+  required></td>
+
+  
+
+ <td><input type="number" style="width:80px;" min="0" max="30" id="t2"
+
+  required></td>
+
+  
+
+  <td><input type="number" style="width:80px;" min="0" max="70" id="e2"
+
+  required></td>
+
+  
+
+        </tr>
+
+        
+
+        <tr>
+
+            <td>3</td>
+
+            <td>CSC 106</td>
+
+            
+
+  <td><input type="number" style="width:80px;" min="0" max="2" id="c3"
+
+  required></td>
+
+  
+
+ <td><input type="number" style="width:80px;" min="0" max="30" id="t3"
+
+  required></td>
+
+  
+
+  <td><input type="number" style="width:80px;" min="0" max="70" id="e3"
+
+  required></td>
+
+  
+
+        </tr>
+
+        
+
+        <tr>
+
+            <td>4</td>
+
+            <td>CYB 112</td>
+
+            
+
+ <td><input type="number" style="width:80px;" min="0" max="2" id="c4"
+
+  required></td>
+
+  
+
+<td><input type="number" style="width:80px;" min="0" max="30" id="t4"
+
+  required></td>
+
+  
+
+  <td><input type="number" style="width:80px;" min="0" max="70" id="e4"
+
+  required></td>
+
+  
+
+        </tr>
+
+        
+
+        <tr>
+
+            <td>5</td>
+
+            <td>GST 112</td>
+
+            
+
+ <td><input type="number" style="width:80px;" min="0" max="2" id="c5"
+
+  required></td>
+
+  
+
+  <td><input type="number" style="width:80px;" min="0" max="30" id="t5"
+
+  required></td>
+
+  
+
+  <td><input type="number" style="width:80px;" min="0" max="70" id="e5"
+
+  required></td>
+
+  
+
+        </tr>
+
+        
+
+        <tr>
+
+            <td>6</td>
+
+            <td>IFT 108</td>
+
+            
+
+  <td><input type="number" style="width:80px;" min="0" max="2" id="c6"
+
+  required></td>
+
+  
+
+  <td><input type="number" style="width:80px;" min="0" max="30" id="t6"
+
+  required></td>
+
+  
+
+  <td><input type="number" style="width:80px;" min="0" max="70" id="e6"
+
+  required></td>
+
+  
+
+        </tr>
+
+        
+
+        <tr>
+
+            <td>7</td>
+
+            <td>MTS 102</td>
+
+            
+
+  <td><input type="number" style="width:80px;" min="0" max="2" id="c7"
+
+  required></td>
+
+  
+
+  <td><input type="number" style="width:80px;" min="0" max="30" id="t7"
+
+  required></td>
+
+  
+
+  <td><input type="number" style="width:80px;" min="0" max="70" id="e7"
+
+  required></td>
+
+  
+
+        </tr>
+
+        
+
+        <tr>
+
+            <td>8</td>
+
+            <td>PHY 102</td>
+
+            
+
+  <td><input type="number" style="width:80px;" min="0" max="2" id="c8"
+
+  required></td>
+
+  
+
+  <td><input type="number" style="width:80px;" min="0" max="30" id="t8"
+
+  required></td>
+
+  
+
+  <td><input type="number" style="width:80px;" min="0" max="70" id="e8"
+
+  required></td>
+
+  
+
+        </tr>
+
+    </table><br>
+
+    
+
+ PHY 108 : <input type="number" style="width:120px;"
+
+placeholder="Total score" min="0" max="100" id="e9" required><br><br>
+
+  
+
+  <input type="submit" value="Calculate GPA">
+
+ 
+
+   
+
+<input type="number" style="width:80px;" min="0" max="100" id="gpa" readonly> <br><br>
+
+  
+
+  </form>
+
+  
+
+  <h3 align="center">CGPA CALCULATOR</h3>
+
+  
+
+  <form onsubmit="return cgpa()" align="center">
+
+      
+
+   Previous GPA : <input type="number" style="width:80px;" min="0" max="5.00" step="0.01" id="pg" required><br><br>
+
+   
+
+   Current GPA : <input type="number" style="width:80px;" min="0" max="5.00" step="0.01" id="cg" required><br><br>
+
+   
+
+   <input type="submit" value="Calculate CGPA">
+
+   
+
+<input type="number" style="width:80px;" id="answer" readonly>
+
+   
+
+  </form>
+
+  
+
+  
+
+  
+
+  <script>
+
+      
+
+      function calc(){
+
+           // COURSE UNIT CALCULATION 
+
+    let cu1 = parseFloat(document.getElementById("c1").value);
+
+    let cu2 = parseFloat(document.getElementById("c2").value);
+
+    let cu3 = parseFloat(document.getElementById("c3").value);
+
+    let cu4 = parseFloat(document.getElementById("c4").value);
+
+    let cu5 = parseFloat(document.getElementById("c5").value);
+
+    let cu6 = parseFloat(document.getElementById("c6").value);
+
+    let cu7 = parseFloat(document.getElementById("c7").value);
+
+    let cu8 = parseFloat(document.getElementById("c8").value);
+
+    
+
+    let totalCourseUnit = (cu1 + cu2 + cu3 + cu4 + cu5 + cu6 + cu7 + cu8);
+
+    
+
+    totalCourseUnit = totalCourseUnit + 1;
+
+    
+
+    
+
+                 // TEST SCORE
+
+    let ts1 = parseFloat(document.getElementById("t1").value);
+
+    let ts2 = parseFloat(document.getElementById("t2").value);
+
+    let ts3 = parseFloat(document.getElementById("t3").value);
+
+    let ts4 = parseFloat(document.getElementById("t4").value);
+
+    let ts5 = parseFloat(document.getElementById("t5").value);
+
+    let ts6 = parseFloat(document.getElementById("t6").value);
+
+    let ts7 = parseFloat(document.getElementById("t7").value);
+
+    let ts8 = parseFloat(document.getElementById("t8").value);
+
+    
+
+                // EXAM SCORE 
+
+    let es1 = parseFloat(document.getElementById("e1").value);
+
+    let es2 = parseFloat(document.getElementById("e2").value);
+
+    let es3 = parseFloat(document.getElementById("e3").value);
+
+    let es4 = parseFloat(document.getElementById("e4").value);
+
+    let es5 = parseFloat(document.getElementById("e5").value);
+
+    let es6 = parseFloat(document.getElementById("e6").value);
+
+    let es7 = parseFloat(document.getElementById("e7").value);
+
+    let es8 = parseFloat(document.getElementById("e8").value);
+
+    let es9 = parseFloat(document.getElementById("e9").value);
+
+    
+
+          // CALCULATION FOR CHM 104
+
+          
+
+    let chm = ts1 + es1;
+
+    
+
+    if (chm >= 70 && chm <= 100){
+
+        chm = 5 * cu1;
+
+    }
+
+    else if (chm >= 60 && chm <= 69){
+
+        chm = 4 * cu1;}
+
+        
+
+    else if (chm >= 50 && chm <= 59){
+
+        chm = 3 * cu1;}
+
+        
+
+    else if (chm >= 45 && chm <= 49){
+
+        chm = 2 * cu1;}
+
+        
+
+    else if (chm >= 40 && chm <= 44){
+
+        chm = 1 * cu1;}
+
+        
+
+     else {chm = 0 * cu1;}
+
+     
+
+          // CALCULATION FOR COS 102
+
+          
+
+     let cos = ts2 + es2;
+
+     
+
+     if (cos >= 70 && cos <= 100){
+
+         cos = 5 * cu2;
+
+     }
+
+     else if (cos >= 60 && cos <= 69){
+
+         cos = 4 * cu2;
+
+     }
+
+     else if (cos >= 50 && cos <= 59){
+
+         cos = 3 * cu2;
+
+     }
+
+     else if (cos >= 45 && cos <= 49){
+
+         cos = 2 * cu2;
+
+     }
+
+     else if (cos >= 40 && cos <= 44){
+
+         cos = 1 * cu2;
+
+     }
+
+     else {cos = 0 * cu2;}
+
+     
+
+          // CALCULATION FOR CSC 106
+
+     
+
+     let csc = ts3 + es3;
+
+     
+
+     if (csc >= 70 && csc <= 100){
+
+         csc = 5 * cu3;
+
+     }
+
+     else if (csc >= 60 && csc <= 69){
+
+         csc = 4 * cu3;}
+
+      
+
+     else if (csc >= 50 && csc <= 59){
+
+         csc = 3 * cu3;}
+
+         
+
+     else if (csc >= 45 && csc <= 49){
+
+         csc = 2 * cu3;}
+
+         
+
+     else if (csc >= 40 && csc <= 44){
+
+         csc = 1 * cu3;}
+
+         
+
+     else {csc = 0 * cu3;}
+
+     
+
+         // CALCULATION FOR CYB 112
+
+         
+
+     let cyb = ts4 + es4;
+
+     
+
+     if (cyb >= 70 && cyb <= 100){
+
+         cyb = 5 * cu4;
+
+     }
+
+     else if (cyb >= 60 && cyb <= 69){
+
+         cyb = 4 * cu4;
+
+     }
+
+     else if (cyb >= 50 && cyb <= 59){
+
+         cyb = 3 * cu4;
+
+     }
+
+     else if (cyb >= 45 && cyb <= 49){
+
+         cyb = 2 * cu4;
+
+     }
+
+     else if (cyb >= 40 && cyb <= 44){
+
+         cyb = 1 * cu4;
+
+     }
+
+     else {cyb = 0 * cu4;}
+
+     
+
+         // CALCULATION FOR GST 112
+
+         
+
+    let gst = ts5 + es5;
+
+    
+
+    if (gst >= 70 && gst <= 100){
+
+        gst = 5 * cu5;
+
+    }
+
+    else if (gst >= 60 && gst <= 69){
+
+        gst = 4 * cu5;
+
+    }
+
+    else if (gst >= 50 && gst <= 59){
+
+        gst = 3 * cu5;
+
+    }
+
+    else if (gst >= 45 && gst <= 49){
+
+        gst = 2 * cu5;
+
+    }
+
+    else if (gst >= 40 && gst <= 44){
+
+        gst = 1 * cu5;
+
+    }
+
+    else {gst = 0 * cu5;}
+
+    
+
+         // CALCULATION FOR IFT 108
+
+         
+
+    let ift = ts6 + es6;
+
+    
+
+    if (ift >= 70 && ift <= 100){
+
+        ift = 5 * cu6;
+
+    }
+
+    else if (ift >= 60 && ift <= 69){
+
+        ift = 4 * cu6;
+
+    }
+
+    else if (ift >= 50 && ift <= 59){
+
+        ift = 3 * cu6;
+
+    }
+
+    else if (ift >= 45 && ift <= 49){
+
+        ift = 2 * cu6;
+
+    }
+
+    else if (ift >= 40 && ift <= 44){
+
+        ift = 1 * cu6;
+
+    }
+
+    else {ift = 0 * cu6;}
+
+    
+
+        // CALCULATION FOR MTS 102
+
+        
+
+    let mts = ts7 + es7;
+
+    
+
+    if (mts >= 70 && mts <= 100){
+
+        mts = 5 * cu7;
+
+    }
+
+    else if (mts >= 60 && mts <= 69){
+
+        mts = 4 * cu7;
+
+    }
+
+    else if (mts >= 50 && mts <= 59){
+
+        mts = 3 * cu7;
+
+    }
+
+    else if (mts >= 45 && mts <= 49){
+
+        mts = 2 * cu7;
+
+    }
+
+    else if (mts >= 40 && mts <= 44){
+
+        mts = 1 * cu7;
+
+    }
+
+    else {mts = 0 * cu7;}
+
+    
+
+          // CALCULATION FOR PHY 102
+
+          
+
+    let phy = ts8 + es8;
+
+    
+
+    if (phy >= 70 && phy <= 100){
+
+        phy = 5 * cu8;
+
+    }
+
+    else if (phy >= 60 && phy <= 69){
+
+        phy = 4 * cu8;
+
+    }
+
+    else if (phy >= 50 && phy <= 59){
+
+        phy = 3 * cu8;
+
+    }
+
+    else if (phy >= 45 && phy <= 49){
+
+        phy = 2 * cu8;
+
+    }
+
+    else if (phy >= 40 && phy <= 44){
+
+        phy = 1 * cu8;
+
+    }
+
+    else {phy = 0 * cu8;}
+
+    
+
+           // CALCULATION FOR PHY 108
+
+            
+
+    let ph = es9;
+
+    
+
+    if (ph >= 70 && ph <= 100){
+
+        ph = 5 * 1
+
+    }
+
+    else if (ph >= 60 && ph <= 69){
+
+        ph = 4 * 1
+
+    }
+
+    else if (ph >= 50 && ph <= 59){
+
+        ph = 3 * 1
+
+    }
+
+    else if (ph >= 45 && ph <= 49){
+
+        ph = 2 * 1
+
+    }
+
+    else if (ph >= 40 && ph <= 44){
+
+        ph = 1 * 1
+
+    }
+
+    else {ph = 0;}
+
+    
+
+            // CALCULATION FOR GPA
+
+            
+
+    let totalScore = (chm + cos + csc + cyb + gst+ ift + mts + phy + ph);
+
+    
+
+    let gpa = (totalScore/totalCourseUnit);
+
+     
+
+document.getElementById("gpa").value = gpa.toFixed(2);
+
+ 
+
+ return false;
+
+     
+
+}
+
+function cgpa(){
+
+    
+
+ let previous = parseFloat(document.getElementById("pg").value);
+
+ 
+
+ let current = parseFloat(document.getElementById("cg").value);
+
+ 
+
+ let cummCgpa = (previous + current)/2;
+
+ 
+
+document.getElementById("answer").value=cummCgpa.toFixed(2);
+
+ 
+
+ return false ;
+
+}
+
+  </script>
+
+</body>
+
+</html>
+    
+  </body>
+  
+</html>
